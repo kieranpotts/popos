@@ -150,9 +150,10 @@ xkb-options=@as []
 clock-format='24h'
 color-scheme='prefer-dark'
 enable-hot-corners=true
-font-name='DejaVu Sans'
+font-name='DejaVu Sans 10.5'
 gtk-theme='adw-gtk3-dark'
 icon-theme='Cosmic'
+monospace-font-name='DejaVu Sans Mono 10.5'
 show-battery-percentage=true
 toolkit-accessibility=true
 
@@ -279,8 +280,8 @@ show-sidebar=false
 sidebar-page='thumbnails'
 sidebar-size=393
 sizing-mode='free'
-window-ratio=(1.5925278860368228, 1.2638230647709321)
-zoom=1.0
+window-ratio=(0.97433140706894217, 1.2638230647709321)
+zoom=0.93656700994191633
 
 [org/gnome/evolution-data-server]
 migrated=true
@@ -489,10 +490,10 @@ location-mode='path-bar'
 show-hidden=false
 show-size-column=true
 show-type-column=true
-sidebar-width=171
+sidebar-width=174
 sort-column='name'
 sort-directories-first=true
 sort-order='ascending'
 type-format='category'
-window-position=(35, 32)
-window-size=(1086, 538)
+window-position=(20, 20)
+window-size=(948, 1017)
