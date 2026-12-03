@@ -1,6 +1,6 @@
 # Contributing
 
-<!-- Agents MUST read ./AGENTS.md. This document is for humans. -->
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
 
 > [!NOTE]
 > This repo is not open to external contributions.

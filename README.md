@@ -1,5 +1,7 @@
 # Pop_OS!
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 **My Pop_OS! config, for backup and migration purposes.**
 
 ## Export and import
