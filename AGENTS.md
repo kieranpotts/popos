@@ -39,6 +39,9 @@ or lint tooling.
   releases. `run/import` pins it to a specific commit (`COS_CLI_REV`) rather
   than floating on `main`. Bump that rev deliberately, not automatically.
 
+- Agents SHOULD use `tmp/` at the repository root as their scratchpad. Create
+  the directory as needed. Git ignores its contents.
+
 ## References
 
 The following technical standards (TS) govern this project. Fetch and ingest
