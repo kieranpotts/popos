@@ -22,6 +22,9 @@ or lint tooling.
   machine. Changes the machine's desktop config. For options, run
   `./run/import --help`.
 
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
+
 ## Rules
 
 - Do not symlink `~/.config/cosmic` directly to the archive in this
