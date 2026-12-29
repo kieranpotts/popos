@@ -88,8 +88,9 @@ no-op rather than an error. `run/import`:
   `COSMIC_STARTUP_APPS` available to autostart apps (`~/.bashrc` is NOT
   sourced by autostart, so this is never set there); takes effect on the
   next fresh login, not mid-session
-- installs an autostart entry (`~/.config/autostart/cosmic-startup-workspaces.desktop`)
-  that runs the script in place from this repo checkout
+- installs an autostart entry
+  (`~/.config/autostart/cosmic-startup-workspaces.desktop`) that runs the script
+  in place from this repo checkout
 
 Before relying on it, run `cos-cli info` with each app open to find its real
 app ID for this machine, and update the entries in
